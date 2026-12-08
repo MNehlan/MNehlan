@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Muhammed Nehlan | Full Stack Software Engineer
+# 👋 Hi, I'm Muhammed Nehlan | Aspiring Full Stack Software Engineer
 
 Building modern, scalable web applications with clean code and best practices.
 
@@ -6,9 +6,9 @@ Building modern, scalable web applications with clean code and best practices.
 
 ## 👨‍💻 About Me
 
-I'm a passionate **Full Stack Software Engineer** from **Kerala, India**, specializing in creating responsive, user-friendly web applications. I'm committed to writing maintainable code and staying up to date with the latest technologies in web development.
+I'm a passionate **Aspiring Full Stack Software Engineer** from **Kerala, India**, specializing in creating responsive, user-friendly web applications. I'm committed to writing maintainable code and staying up to date with the latest technologies in web development.
 
-- 💼 Full Stack Software Engineer
+- 💼 Aspiring Full Stack Software Engineer
 - 📍 Based in **Kerala, India**
 - 📧 **[nehlan.mn@gmail.com](mailto:nehlan.mn@gmail.com)**
 - 🔗 **[LinkedIn](https://www.linkedin.com/in/muhammed-nehlan)** | **[GitHub](https://github.com/MNehlan)**
